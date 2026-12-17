@@ -4618,6 +4618,18 @@ viewBox="0 0 860 190">
 <title>2026-12-16: level 1</title>
 </rect>
 
+<rect
+    class="cell"
+    x="946"
+    y="86"
+    width="13"
+    height="13"
+    rx="3"
+    fill="#161b22"
+    style="animation-delay:1.355s">
+<title>2026-12-17: level 0</title>
+</rect>
+
 <text
     class="label"
     x="700"

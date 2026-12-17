@@ -1058,6 +1058,10 @@
       "level": 1
     },
     {
+      "date": "2026-12-17",
+      "level": 0
+    },
+    {
       "date": "2025-12-19",
       "level": 0
     },
@@ -1475,7 +1479,7 @@
     }
   ],
   "stats": {
-    "calendar_days": 368,
+    "calendar_days": 369,
     "active_days": 75,
     "current_streak": 10,
     "longest_streak": 11
